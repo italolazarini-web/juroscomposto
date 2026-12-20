@@ -1,0 +1,6 @@
+{
+  "name": "Verto — Compound Interest Simulator",
+  "description": "Liquid-glass compound interest investment simulator with weekly, monthly, and annual periods in English and Portuguese.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

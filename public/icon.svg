@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="28%" r="72%">
+      <stop offset="0%" stop-color="#A3FF12" stop-opacity="0.28"/>
+      <stop offset="55%" stop-color="#1E3410" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#060906" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="glass" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.22"/>
+      <stop offset="45%" stop-color="#FFFFFF" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#A3FF12" stop-opacity="0.16"/>
+    </linearGradient>
+    <linearGradient id="lime" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C8FF57"/>
+      <stop offset="100%" stop-color="#89E600"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="#060906"/>
+  <rect width="512" height="512" rx="112" fill="url(#glow)"/>
+  <rect x="38" y="38" width="436" height="436" rx="92" fill="url(#glass)" stroke="rgba(255,255,255,0.16)" stroke-width="2.5"/>
+  <path d="M138 176 L248 342 C252 348 260 348 264 342 L374 176" stroke="url(#lime)" stroke-width="34" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="374" cy="176" r="20" fill="#A3FF12"/>
+  <circle cx="374" cy="176" r="9" fill="#060906"/>
+</svg>
